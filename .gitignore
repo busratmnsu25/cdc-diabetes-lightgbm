@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset file downloaded from UCI
+*.csv
+
+# OS
+.DS_Store
+Thumbs.db
